@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/empmanagesystem/static/css/main.d0e74e72.css",
+    "main.js": "/empmanagesystem/static/js/main.ee8f8518.js",
+    "static/js/453.46c4f5f3.chunk.js": "/empmanagesystem/static/js/453.46c4f5f3.chunk.js",
+    "index.html": "/empmanagesystem/index.html",
+    "main.d0e74e72.css.map": "/empmanagesystem/static/css/main.d0e74e72.css.map",
+    "main.ee8f8518.js.map": "/empmanagesystem/static/js/main.ee8f8518.js.map",
+    "453.46c4f5f3.chunk.js.map": "/empmanagesystem/static/js/453.46c4f5f3.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d0e74e72.css",
+    "static/js/main.ee8f8518.js"
+  ]
+}
